@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Wordle Suomi</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="top-bar">
+      <div id="top-controls">
+        <button id="sound-toggle-btn" class="icon-btn" type="button" aria-label="Äänet päälle tai pois" title="Äänet">
+          <!-- Päivittyy JS:ssä -->
+        </button>
+        <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="Vaihda teemaa" title="Teema">
+          <!-- Päivittyy JS:ssä -->
+        </button>
+      </div>
+    </header>
+
+    <div id="toast-container"></div>
+
+    <main id="board-container">
+      <div id="board"></div>
+    </main>
+
+    <div id="endgame-bar" class="hidden">
+      <p id="endgame-message"></p>
+      <button id="new-game-btn" type="button">Uusi sana</button>
+    </div>
+
+    <footer id="keyboard-container">
+      <div id="keyboard"></div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
