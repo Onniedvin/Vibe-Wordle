@@ -339,6 +339,30 @@ html, body {
   color: #ffffff;
 }
 
+.secondary-btn {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--tile-border-empty);
+  border-radius: 4px;
+  background-color: transparent;
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.secondary-btn:hover {
+  background-color: var(--bg-color);
+}
+
+.secondary-btn:active {
+  transform: scale(0.95);
+}
+
 /* Animaatiot */
 @keyframes pop {
   50% { transform: scale(1.08); }

@@ -38,6 +38,7 @@ const endgameMessage = document.getElementById('endgame-message');
 const newGameBtn = document.getElementById('new-game-btn');
 const soundToggleBtn = document.getElementById('sound-toggle-btn');
 const themeToggleBtn = document.getElementById('theme-toggle-btn');
+const lookupLink = document.getElementById('lookup-link');
 
 async function init() {
   applyTheme(manualTheme);
@@ -71,6 +72,9 @@ async function init() {
     showToast('Virhe sanalistan latauksessa. Tarkista words.json.', { persistent: true });
     console.error(err);
   }
+  lookupLink.addEventListener('click', () => {
+  playSound('/src/click.mp3');
+});
 }
 
 function getEffectiveTheme() {
@@ -155,6 +159,7 @@ function startNewGame() {
   if (wordList.length === 0) return;
 
   targetWord = wordList[Math.floor(Math.random() * wordList.length)];
+  lookupLink.href = `https://www.suomisanakirja.fi/${encodeURIComponent(targetWord.toLowerCase())}`;
   currentRow = 0;
   currentGuess = '';
   isGameOver = false;
